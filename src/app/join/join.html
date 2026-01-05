@@ -1,0 +1,28 @@
+<!-- Join Us Page Content -->
+<section class="join-hero">
+  <h1>Join Our Mailing List!</h1>
+  <p>Join and meet thousands of academicians around the globe and stay updated!</p>
+  <button class="btn-primary" (click)="joinNow()">Click here to JOIN!</button>
+</section>
+<section class="join-section">
+  <h2>Fill the form below:</h2>
+  <form (ngSubmit)="submit()" #joinForm="ngForm">
+    <div class="form-row">
+      <input type="text" [(ngModel)]="firstname" name="firstname" placeholder="Firstname" required>
+      <input type="text" [(ngModel)]="lastname" name="lastname" placeholder="Lastname" required>
+    </div>
+    <input type="text" [(ngModel)]="fullname" name="fullname" placeholder="Fullname" required>
+    <input type="email" [(ngModel)]="email" name="email" placeholder="Enter Email Address" required>
+    <input type="email" [(ngModel)]="altEmail" name="altEmail" placeholder="Alternate Email Address">
+    <input type="text" [(ngModel)]="institution" name="institution" placeholder="Enter Institution/Affiliation" required>
+    <input type="text" [(ngModel)]="academicHistory" name="academicHistory" placeholder="Academic Institution History">
+    <button class="btn-primary" type="submit">Submit</button>
+  </form>
+  <div *ngIf="submitted" class="thank-you">
+    <p>Fullname: {{ fullname }}</p>
+    <p>Enter Email Address: {{ email }}</p>
+    <p>Alternate Email Address: {{ altEmail }}</p>
+    <p>Enter Institution/Affiliation: {{ institution }}</p>
+    <p>Academic Institution History: {{ academicHistory }}</p>
+  </div>
+</section>

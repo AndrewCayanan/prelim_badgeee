@@ -1,0 +1,25 @@
+<!-- Main Page Content -->
+<section class="main-hero">
+  <h1>{{ title() }}</h1>
+  <p>Research Conferences<br>Join our online events this 2026!</p>
+  <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80" alt="Conference City" class="hero-img">
+  <div class="cta-buttons">
+    <a routerLink="/join" class="btn-primary">Early Bird Registration</a>
+  </div>
+</section>
+<section class="main-features">
+  <h2>Join our Research Conferences around the Globe!</h2>
+  <div class="conference-cards">
+    <div class="card" *ngFor="let conf of conferences">
+      <img [src]="conf.img" alt="{{ conf.city }}" class="card-img">
+      <h3>{{ conf.city }}</h3>
+      <p>{{ conf.desc }}</p>
+      <table>
+        <tr *ngFor="let topic of conf.topics">
+          <td>{{ topic }}</td>
+        </tr>
+      </table>
+      <a href="#" class="learn-more">Learn more</a>
+    </div>
+  </div>
+</section>

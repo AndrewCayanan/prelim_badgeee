@@ -1,0 +1,14 @@
+<!-- Professional Navigation Bar -->
+<nav class="navbar">
+  <div class="navbar-container">
+    <span class="navbar-brand">Bulol</span>
+    <div class="navbar-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/partners" routerLinkActive="active">Partners</a>
+      <a routerLink="/about" routerLinkActive="active">About</a>
+      <a routerLink="/join" routerLinkActive="active">Join Us</a>
+    </div>
+  </div>
+</nav>
+<hr>
+<router-outlet></router-outlet>

@@ -1,0 +1,90 @@
+/* About Page Styles */
+.about-section {
+  background: #fff;
+  color: #232526;
+  padding: 2rem 1rem;
+  border-radius: 1rem;
+  max-width: 900px;
+  margin: 2rem auto 0 auto;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.about-section h1 {
+  color: #ff9800;
+}
+.about-section h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+.about-list {
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+  font-size: 1.1rem;
+}
+.about-list li {
+  margin-bottom: 0.5rem;
+}
+.btn-primary {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 1rem;
+}
+.btn-primary:hover {
+  background: #0d47a1;
+}
+.btn-secondary {
+  background: transparent;
+  color: #1976d2;
+  border: 2px solid #1976d2;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  margin-bottom: 1rem;
+}
+.btn-secondary:hover {
+  background: #1976d2;
+  color: #fff;
+}
+.about-extra {
+  background: #f5f7fa;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+.about-extra h3 {
+  margin-top: 0;
+  color: #3ec6e0;
+}
+.about-hero {
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  background: url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+  color: #fff;
+  position: relative;
+}
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.about-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.gift-message {
+  background: #e3f2fd;
+  color: #1976d2;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin: 1rem 0;
+  font-weight: bold;
+}

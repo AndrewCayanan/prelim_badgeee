@@ -1,0 +1,27 @@
+<!-- Partners Page Content -->
+<section class="partners-hero">
+  <h1>Our Partners</h1>
+  <p>You can achieve a very impressive effect by using our animated navbar, which is transparent on start, and changes color after the scroll.</p>
+  <button class="btn-secondary">Become a Sponsor</button>
+</section>
+<section class="partners-table-section">
+  <h2>Below are our Corporate Partners</h2>
+  <table class="partners-table">
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Trademark</th>
+        <th>Sponsorship</th>
+        <th>Go to Website</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let partner of partners">
+        <td>{{ partner.company }}</td>
+        <td><img [src]="partner.logo" alt="{{ partner.company }} Logo" class="partner-logo"></td>
+        <td>{{ partner.sponsorship }}</td>
+        <td><a [href]="partner.website" target="_blank" class="partner-link">View website</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
